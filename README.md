@@ -11,6 +11,8 @@ One searchable page with the main points a developer needs from the Claude Acade
 
 One card per lesson with its key points and, where useful, a short code example.
 
+**Practice quizzes:** every section has a quiz button with instant feedback and explanations, each topic has a 15-question practice set, and the top bar has a 20-question mixed quiz (242 questions in total).
+
 For full lesson notes and practice quizzes, see the [Claude Courses Study Guide](https://fazalkhan09.github.io/claude-courses-study-guide/).
 
 This page is generated from the study guide's data by `tools/build-dev.js` in the [study guide repo](https://github.com/fazalkhan09/claude-courses-study-guide). Edit the data there and rebuild; don't edit `index.html` by hand.
